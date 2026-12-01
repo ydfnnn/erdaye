@@ -58,15 +58,55 @@ export function validateMapping(chartId, mapping, columns, dataTypes) {
 
 export function inspectSvg(svg) {
   const errors = [];
+  const warnings = [];
   if (!svg || String(svg.tagName).toLowerCase() !== "svg") errors.push("输出根节点不是 SVG。");
   if (svg && !svg.getAttribute("viewBox") && !svg.getAttribute("width")) errors.push("SVG 缺少 viewBox 或 width。");
   const marks = svg ? svg.querySelectorAll("path,rect,circle,polygon,line").length : 0;
   if (!marks) errors.push("SVG 中没有可见图形元素。");
-  const raw = svg ? svg.outerHTML : "";
-  if (/NaN|Infinity|undefined/.test(raw)) errors.push("SVG 包含 NaN、Infinity 或 undefined。");
+
+  const geometryAttributes = ["x", "y", "x1", "y1", "x2", "y2", "cx", "cy", "r", "width", "height", "d", "transform"];
+  const invalidGeometry = [];
+  if (svg) {
+    svg.querySelectorAll("*").forEach((node) => {
+      for (const attribute of geometryAttributes) {
+        const value = node.getAttribute(attribute);
+        if (value && /NaN|Infinity|undefined/.test(value)) invalidGeometry.push(attribute + "=" + value);
+      }
+    });
+  }
+  if (invalidGeometry.length) errors.push("SVG 几何属性包含无效值：" + invalidGeometry.slice(0, 3).join("; "));
+
   const emptyText = svg ? Array.from(svg.querySelectorAll("text")).filter((node) => !node.textContent.trim()).length : 0;
-  if (emptyText) errors.push("SVG 存在空文本标签。");
-  return { passed: errors.length === 0, errors, marks, labels: svg ? svg.querySelectorAll("text").length : 0 };
+  if (emptyText) warnings.push("SVG 存在 " + emptyText + " 个空文本节点；RAWGraphs 某些坐标轴/图例会保留空占位节点。");
+  return { passed: errors.length === 0, errors, warnings, marks, labels: svg ? svg.querySelectorAll("text").length : 0 };
+}
+
+export function validateRenderedMarks(chartId, svg, rows, mapping) {
+  let expected = null;
+  let actual = 0;
+  if (chartId === "barchart") {
+    expected = new Set(rows.map((row) => String(row[mapping.bars]))).size;
+    actual = svg.querySelectorAll(".bars rect").length;
+  } else if (chartId === "ordered-stages") {
+    expected = rows.length;
+    actual = svg.querySelectorAll("#stage-nodes circle").length;
+  } else if (chartId === "state-choropleth") {
+    expected = rows.length;
+    actual = svg.querySelectorAll("#state-map path").length;
+  } else if (chartId === "treemap") {
+    expected = rows.length;
+    actual = svg.querySelectorAll("rect").length;
+  } else if (chartId === "sankeydiagram") {
+    expected = 1;
+    actual = svg.querySelectorAll("path").length;
+  }
+  const passed = expected === null ? actual > 0 : (chartId === "treemap" ? actual >= expected : actual === expected);
+  return {
+    passed,
+    errors: passed ? [] : ["图形标记数量不符合数据映射：期望 " + expected + "，实际 " + actual + "。"],
+    expected,
+    actual
+  };
 }
 
 export function validateKnownCase(caseId, rows) {

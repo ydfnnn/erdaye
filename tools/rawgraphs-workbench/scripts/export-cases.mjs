@@ -6,7 +6,7 @@ import { JSDOM } from "jsdom";
 import { chart } from "@rawgraphs/rawgraphs-core";
 import { barchart, treemap, sankeydiagram } from "@rawgraphs/rawgraphs-charts";
 import { parseCSV } from "../src/lib/csv.js";
-import { validateDataset, validateMapping, inspectSvg, validateKnownCase } from "../src/lib/quality.js";
+import { validateDataset, validateMapping, inspectSvg, validateKnownCase, validateRenderedMarks } from "../src/lib/quality.js";
 import { applySCIMGTheme, attachSvgMetadata } from "../src/lib/styleAdapter.js";
 import { orderedStages } from "../src/charts/orderedStages.js";
 import { setStateTopology, stateChoropleth } from "../src/charts/stateChoropleth.js";
@@ -89,11 +89,13 @@ function renderOne({ caseId, chartId, fields, parsed, sourceText, sourceName, lo
   const styleLock = JSON.stringify(parsed.rows) === beforeRows && JSON.stringify(mapping) === beforeMapping;
   const geographyMatch = chartId !== "state-choropleth" || Number(svg.getAttribute("data-matched-geometries")) === parsed.rows.length;
   const svgCheck = inspectSvg(svg);
+  const markCheck = validateRenderedMarks(chartId, svg, parsed.rows, fields);
   const checks = [
     { name: "dataset", passed: dataCheck.passed, errors: dataCheck.errors },
     { name: "mapping", passed: mappingCheck.passed, errors: mappingCheck.errors },
     { name: "case invariants", passed: caseCheck.passed, errors: caseCheck.errors },
     { name: "svg structure", passed: svgCheck.passed, errors: svgCheck.errors },
+    { name: "chart marks", passed: markCheck.passed, errors: markCheck.errors },
     { name: "SC-IMG data lock", passed: styleLock, errors: styleLock ? [] : ["Data or mapping changed during style adaptation."] },
     { name: "geography join", passed: geographyMatch, errors: geographyMatch ? [] : ["Matched geometry count differs from input row count."] }
   ];

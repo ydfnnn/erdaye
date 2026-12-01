@@ -4,7 +4,7 @@ import { barchart, treemap, sankeydiagram } from "@rawgraphs/rawgraphs-charts";
 import cases from "./data/cases.json";
 import { parseCSV, sha256 } from "./lib/csv.js";
 import { aggregateRows } from "./lib/transforms.js";
-import { validateDataset, validateMapping, inspectSvg, validateKnownCase } from "./lib/quality.js";
+import { validateDataset, validateMapping, inspectSvg, validateKnownCase, validateRenderedMarks } from "./lib/quality.js";
 import { applySCIMGTheme, attachSvgMetadata } from "./lib/styleAdapter.js";
 import { orderedStages } from "./charts/orderedStages.js";
 import { setStateTopology, stateChoropleth } from "./charts/stateChoropleth.js";
@@ -411,6 +411,7 @@ async function renderChart() {
     attachSvgMetadata(svg, metadata);
 
     const svgCheck = inspectSvg(svg);
+    const markCheck = validateRenderedMarks(chartId, svg, state.rows, fields);
     const styleLockCheck = JSON.stringify(state.rows) === dataSnapshot && JSON.stringify(mapping) === mappingSnapshot;
     const geographyCheck = chartId !== "state-choropleth" || Number(svg.getAttribute("data-matched-geometries")) === state.rows.length;
     const checks = [
@@ -418,6 +419,7 @@ async function renderChart() {
       { name: "字段映射", ...mappingCheck },
       { name: "案例不变量", ...knownCheck },
       { name: "SVG 结构", ...svgCheck },
+      { name: "图形标记数量", ...markCheck },
       { name: "SC-IMG 数据锁定", passed: styleLockCheck, errors: styleLockCheck ? [] : ["样式适配改变了数据或映射对象。"] },
       { name: "地理匹配", passed: geographyCheck, errors: geographyCheck ? [] : ["地图几何匹配数量与数据记录数不一致。"] }
     ];
