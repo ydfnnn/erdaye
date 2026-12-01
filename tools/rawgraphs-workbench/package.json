@@ -1,0 +1,30 @@
+{
+  "name": "erdaye-rawgraphs-workbench",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local-first RAWGraphs CSV-to-SVG workbench for the erdaye infographic knowledge base",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "test": "node --test",
+    "validate:coverage": "node scripts/validate-coverage.mjs",
+    "export:cases": "node scripts/export-cases.mjs",
+    "check": "npm test && npm run validate:coverage && npm run build"
+  },
+  "dependencies": {
+    "@rawgraphs/rawgraphs-charts": "1.1.0",
+    "@rawgraphs/rawgraphs-core": "1.0.0",
+    "d3": "7.9.0",
+    "d3-dsv": "3.0.1",
+    "topojson-client": "3.1.0",
+    "us-atlas": "3.0.1"
+  },
+  "devDependencies": {
+    "jsdom": "26.1.0",
+    "vite": "7.3.6"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

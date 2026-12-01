@@ -23,4 +23,8 @@
 - [全库案例索引](../../案例索引.md)
 - [知识回写规范](../../案例录入与知识回写规范.md)
 - PDF 标签来源：第 76 页
-- 当前实际入仓的图像案例：**0**
+- 当前归档案例：**1**（CASE-0004 为真实 Census 数据重建，不是第三方原作图像）
+
+
+## 已登记执行案例
+- [CASE-0004｜Census Region → Division → State 人口层级树图](./CASE-0004-Census-Region-Division-State-Treemap/README.md)：RAWGraphs Treemap，面积编码人口总量。

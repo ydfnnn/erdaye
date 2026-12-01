@@ -1,0 +1,52 @@
+state_fips,state,region,division,country,population_2020
+01,Alabama,South,East South Central,United States,5024279
+02,Alaska,West,Pacific,United States,733391
+04,Arizona,West,Mountain,United States,7151502
+05,Arkansas,South,West South Central,United States,3011524
+06,California,West,Pacific,United States,39538223
+08,Colorado,West,Mountain,United States,5773714
+09,Connecticut,Northeast,New England,United States,3605944
+10,Delaware,South,South Atlantic,United States,989948
+11,District of Columbia,South,South Atlantic,United States,689545
+12,Florida,South,South Atlantic,United States,21538187
+13,Georgia,South,South Atlantic,United States,10711908
+15,Hawaii,West,Pacific,United States,1455271
+16,Idaho,West,Mountain,United States,1839106
+17,Illinois,Midwest,East North Central,United States,12812508
+18,Indiana,Midwest,East North Central,United States,6785528
+19,Iowa,Midwest,West North Central,United States,3190369
+20,Kansas,Midwest,West North Central,United States,2937880
+21,Kentucky,South,East South Central,United States,4505836
+22,Louisiana,South,West South Central,United States,4657757
+23,Maine,Northeast,New England,United States,1362359
+24,Maryland,South,South Atlantic,United States,6177224
+25,Massachusetts,Northeast,New England,United States,7029917
+26,Michigan,Midwest,East North Central,United States,10077331
+27,Minnesota,Midwest,West North Central,United States,5706494
+28,Mississippi,South,East South Central,United States,2961279
+29,Missouri,Midwest,West North Central,United States,6154913
+30,Montana,West,Mountain,United States,1084225
+31,Nebraska,Midwest,West North Central,United States,1961504
+32,Nevada,West,Mountain,United States,3104614
+33,New Hampshire,Northeast,New England,United States,1377529
+34,New Jersey,Northeast,Middle Atlantic,United States,9288994
+35,New Mexico,West,Mountain,United States,2117522
+36,New York,Northeast,Middle Atlantic,United States,20201249
+37,North Carolina,South,South Atlantic,United States,10439388
+38,North Dakota,Midwest,West North Central,United States,779094
+39,Ohio,Midwest,East North Central,United States,11799448
+40,Oklahoma,South,West South Central,United States,3959353
+41,Oregon,West,Pacific,United States,4237256
+42,Pennsylvania,Northeast,Middle Atlantic,United States,13002700
+44,Rhode Island,Northeast,New England,United States,1097379
+45,South Carolina,South,South Atlantic,United States,5118425
+46,South Dakota,Midwest,West North Central,United States,886667
+47,Tennessee,South,East South Central,United States,6910840
+48,Texas,South,West South Central,United States,29145505
+49,Utah,West,Mountain,United States,3271616
+50,Vermont,Northeast,New England,United States,643077
+51,Virginia,South,South Atlantic,United States,8631393
+53,Washington,West,Pacific,United States,7705281
+54,West Virginia,South,South Atlantic,United States,1793716
+55,Wisconsin,Midwest,East North Central,United States,5893718
+56,Wyoming,West,Mountain,United States,576851

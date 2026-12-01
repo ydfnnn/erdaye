@@ -23,4 +23,8 @@
 - [全库案例索引](../../案例索引.md)
 - [知识回写规范](../../案例录入与知识回写规范.md)
 - PDF 标签来源：第 73 页
-- 当前实际入仓的图像案例：**0**
+- 当前归档案例：**1**（CASE-0003 为真实 Census 数据重建，不是第三方原作图像）
+
+
+## 已登记执行案例
+- [CASE-0003｜Census Region 人口分类比较](./CASE-0003-Census-Region-State-Population/README.md)：按 Census Region 汇总 2020 州级人口，RAWGraphs Bar chart。

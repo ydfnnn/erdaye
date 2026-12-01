@@ -49,6 +49,18 @@
 ```
 示意 CASE 目录**不代表已上传案例**。每有一张原图才建立一个实际 CASE 子目录；允许多个案例，不限两个。独立原图与其分析必须存放在同一 CASE 中。
 
+## 已接入可执行数据可视化的案例
+
+- [CASE-0002｜Our Process 五阶段流程](./05-流程图型-Process/案例/CASE-0002-Our-Process-曲线流程信息图/README.md)：顺序阶段图与 Sankey 关系图。
+- [CASE-0003｜Census Region 人口分类比较](./06-比较型-Comparison/案例/CASE-0003-Census-Region-State-Population/README.md)：真实 2020 Census 数据，RAWGraphs Bar chart。
+- [CASE-0004｜Census Region / Division / State 层级树图](./09-层级表现型-Hierarchical/案例/CASE-0004-Census-Region-Division-State-Treemap/README.md)：真实 2020 Census 数据，RAWGraphs Treemap。
+- [CASE-0005｜州级人口字母索引](./02-文字型列表型-Informational-List/案例/CASE-0005-States-Alphabetical-Index/README.md)：真实 2020 Census 数据，字母排序 Bar chart。
+- [CASE-0006｜州级人口分级设色图](./07-地标型-Location/案例/CASE-0006-2020-State-Population-Choropleth/README.md)：FIPS 与 Census 州界拓扑连接的自定义 RAWGraphs Chart。
+
+CASE-0003 至 CASE-0006 共用 [一份规范人口 CSV](../08-RAWGraphs可执行数据可视化工作台/数据集/us-states-2020-population.csv) 和[数据字典](../08-RAWGraphs可执行数据可视化工作台/数据集/数据字典.md)，避免同一事实数据在不同案例副本中发生漂移。每个 CASE 都有独立分析与数据集引用文件。
+
+完整运行、SVG 导出和 17 标签执行状态见 [08-RAWGraphs 可执行工作台](../08-RAWGraphs可执行数据可视化工作台/README.md)。
+
 ## 公共规范
 - [案例索引](./案例索引.md)
 - [统一逐图分析模板](./案例分析模板.md)
@@ -58,4 +70,4 @@
 
 ## 2026-11-20：数据集与图像权利增补
 
-**每一 CASE 必备：** `分析.md`、`基础数据集.csv`、`数据字典.md`、原图或经核验的 `原图来源.md`。有其他非主图数值时附 `辅助指标.csv`。原则：单元格原子性、记录粒度明确、量纲一致、来源可溯，复合地理实体名仍算一个对象字段。第三方受版权保护作品未经确认再发布权限时，只引用官方图像并明确未在仓库存图，不以外链冒充原图文件。
+**每一 CASE 必备：** `分析.md`、`基础数据集.csv`、`数据字典.md`、原图或经核验的 `原图来源.md`。有其他非主图数值时附 `辅助指标.csv`。原则：单元格原子性、记录粒度明确、量纲一致、来源可溯，复合地理实体名仍算一个对象字段。第三方受版权保护作品未经确认再发布权限时，只引用官方图像并明确未在仓库存图，不以外链冒充原图文件。若多个 CASE 共用同一份经核验的数据源，允许引用单一 canonical CSV；每个 CASE 必须提供数据集引用、字段字典链接与数据版本，不能复制出互相漂移的数据表。

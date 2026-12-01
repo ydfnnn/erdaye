@@ -1,0 +1,45 @@
+name: RAWGraphs executable workbench
+
+on:
+  push:
+    branches:
+      - main
+      - feat/rawgraphs-executable-pipeline-20261201
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-build-render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install workbench dependencies
+        working-directory: tools/rawgraphs-workbench
+        run: npm install --no-audit --no-fund
+
+      - name: Unit tests, coverage validation and production build
+        working-directory: tools/rawgraphs-workbench
+        run: npm run check
+
+      - name: Render and accept real case SVGs
+        working-directory: tools/rawgraphs-workbench
+        run: npm run export:cases
+
+      - name: Upload SVG and web build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: erdaye-rawgraphs-svg-and-web-build
+          path: |
+            tools/rawgraphs-workbench/artifacts/generated/*.svg
+            tools/rawgraphs-workbench/dist/**
+          if-no-files-found: error

@@ -1,0 +1,127 @@
+[
+  {
+    "id": "CASE-0001",
+    "title": "Fortune 500 都市圈营收",
+    "logic": "地理图型",
+    "tag": "07",
+    "tags": [
+      "01"
+    ],
+    "csv": "/samples/fortune500-metro-revenue.csv",
+    "chart": "barchart",
+    "mapping": {
+      "bars": "metro_area_en",
+      "size": "revenue_usd_billion"
+    },
+    "visualOptions": {
+      "barsOrientation": "horizontal",
+      "sortBarsBy": "totalDescending"
+    },
+    "note": "原始案例无完整都市圈坐标；只做营收比较，不伪造地图坐标。"
+  },
+  {
+    "id": "CASE-0002",
+    "title": "Our Process 五阶段反馈流程",
+    "logic": "编年型",
+    "tag": "05",
+    "tags": [],
+    "csv": "/samples/case-0002-stages.csv",
+    "chart": "ordered-stages",
+    "mapping": {
+      "order": "order_key",
+      "label": "stage_name"
+    },
+    "alternate": {
+      "csv": "/samples/case-0002-relations.csv",
+      "chart": "sankeydiagram",
+      "mapping": {
+        "source": "source_stage_id",
+        "target": "target_stage_id",
+        "size": "link_weight"
+      }
+    },
+    "note": "原图没有真实日期或时长；顺序图不制造时间刻度，Sankey 边权 1 仅表示一条关系记录。"
+  },
+  {
+    "id": "CASE-0003",
+    "title": "Census Region 人口分类比较",
+    "logic": "编目型",
+    "tag": "06",
+    "tags": [
+      "10"
+    ],
+    "csv": "/samples/us-states-2020-population.csv",
+    "chart": "barchart",
+    "mapping": {
+      "bars": "region",
+      "size": "population_2020"
+    },
+    "visualOptions": {
+      "barsOrientation": "horizontal",
+      "sortBarsBy": "totalDescending"
+    },
+    "note": "51 个州级统计单元按官方 Census Region 汇总人口。"
+  },
+  {
+    "id": "CASE-0004",
+    "title": "Census Region → Division → State 层级树图",
+    "logic": "层级型",
+    "tag": "09",
+    "tags": [
+      "10"
+    ],
+    "csv": "/samples/us-states-2020-population.csv",
+    "chart": "treemap",
+    "mapping": {
+      "hierarchy": [
+        "country",
+        "region",
+        "division",
+        "state"
+      ],
+      "size": "population_2020",
+      "label": "state"
+    },
+    "visualOptions": {
+      "showHierarchyLabels": true
+    },
+    "note": "统计分组层级不是行政管辖层级；矩形面积编码人口总量。"
+  },
+  {
+    "id": "CASE-0005",
+    "title": "州级人口字母索引",
+    "logic": "字母表型",
+    "tag": "02",
+    "tags": [
+      "10"
+    ],
+    "csv": "/samples/us-states-2020-population.csv",
+    "chart": "barchart",
+    "mapping": {
+      "bars": "state",
+      "size": "population_2020"
+    },
+    "visualOptions": {
+      "barsOrientation": "horizontal",
+      "sortBarsBy": "name"
+    },
+    "note": "州名字母序是主组织关系，人口是附属数值。"
+  },
+  {
+    "id": "CASE-0006",
+    "title": "2020 州级人口分级设色图",
+    "logic": "地理图型",
+    "tag": "07",
+    "tags": [
+      "10"
+    ],
+    "csv": "/samples/us-states-2020-population.csv",
+    "chart": "state-choropleth",
+    "mapping": {
+      "state": "state_fips",
+      "value": "population_2020",
+      "label": "state"
+    },
+    "note": "FIPS 连接 2017 Census cartographic boundaries；颜色表示绝对人口，不是人口密度。"
+  }
+]
