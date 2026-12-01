@@ -97,7 +97,7 @@ export function validateRenderedMarks(chartId, svg, rows, mapping) {
     expected = rows.length;
     actual = svg.querySelectorAll("rect").length;
   } else if (chartId === "sankeydiagram") {
-    expected = 1;
+    expected = rows.length;
     actual = svg.querySelectorAll("path").length;
   }
   const passed = expected === null ? actual > 0 : (chartId === "treemap" ? actual >= expected : actual === expected);
