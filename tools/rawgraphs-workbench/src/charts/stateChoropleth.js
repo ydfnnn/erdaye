@@ -40,6 +40,9 @@ export const stateChoropleth = {
     }
     const width = Number(options.width || 1040);
     const height = Number(options.height || 680);
+    svgNode.setAttribute("width", String(width));
+    svgNode.setAttribute("height", String(height));
+    svgNode.setAttribute("viewBox", "0 0 " + width + " " + height);
     const geo = feature(stateTopology, stateTopology.objects.states);
     const values = new Map(data.map((row) => [row.stateFips, row]));
     const matched = geo.features.filter((item) => values.has(String(item.id).padStart(2, "0")));

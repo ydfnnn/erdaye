@@ -32,6 +32,9 @@ export const orderedStages = {
   render(svgNode, data, options) {
     const width = Number(options.width || 1040);
     const height = Number(options.height || 460);
+    svgNode.setAttribute("width", String(width));
+    svgNode.setAttribute("height", String(height));
+    svgNode.setAttribute("viewBox", "0 0 " + width + " " + height);
     const margin = { left: 90, right: 90, top: 90, bottom: 90 };
     const centerY = Math.round(height * 0.48);
     const x = d3.scalePoint()
