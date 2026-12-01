@@ -1,0 +1,7 @@
+axis,positive_pole,negative_pole,positive_score,negative_score,evidence,reviewer,date,status
+1,抽象,具象,,,,,,pending
+2,实用,修饰,,,,,,pending
+3,致密,稀疏,,,,,,pending
+4,多维,单维,,,,,,pending
+5,创新,通用,,,,,,pending
+6,简洁,冗余,,,,,,pending
