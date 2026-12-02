@@ -1,0 +1,23 @@
+{
+  "profile_ref": {
+    "id": "SP-001",
+    "version": "1.0.0"
+  },
+  "source_system": "07风格分析与克隆系统",
+  "source_rule_ids": [
+    "S01",
+    "S02",
+    "S03",
+    "S04"
+  ],
+  "implementation_tokens": {
+    "background": "#263B4A",
+    "foreground": "#F2F0E8",
+    "muted": "#AAB8C2",
+    "accent": "#DFA34A",
+    "neutralMark": "#C4D0D8"
+  },
+  "token_values_are_measured_from_reference": false,
+  "preserve_data_semantics": true,
+  "notes": "颜色是工作台呈现适配的设计令牌，不是对 SP-001 参考图的像素取色。"
+}

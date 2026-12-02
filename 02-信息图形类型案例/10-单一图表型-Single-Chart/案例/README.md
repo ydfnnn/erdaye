@@ -23,4 +23,11 @@
 - [全库案例索引](../../案例索引.md)
 - [知识回写规范](../../案例录入与知识回写规范.md)
 - PDF 标签来源：第 77 页
-- 当前实际入仓的图像案例：**0**
+- 当前关联执行案例：**4**（作为辅助标签引用，不在本目录复制原图或数据）
+
+
+## 已登记辅助标签案例
+- [CASE-0003｜Census Region 人口比较](../../06-比较型-Comparison/案例/CASE-0003-Census-Region-State-Population/README.md)
+- [CASE-0004｜Census 人口层级树图](../../09-层级表现型-Hierarchical/案例/CASE-0004-Census-Region-Division-State-Treemap/README.md)
+- [CASE-0005｜州级人口字母索引](../../02-文字型列表型-Informational-List/案例/CASE-0005-States-Alphabetical-Index/README.md)
+- [CASE-0006｜州级人口分级设色图](../../07-地标型-Location/案例/CASE-0006-2020-State-Population-Choropleth/README.md)

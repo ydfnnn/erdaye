@@ -1,0 +1,18 @@
+tag_id,tag_name,logic_candidates,execution_class,rawgraphs_status,case_ids,validation_status,notes
+01,混合型 Mixed Charts,编年型|层级型|编目型|字母表型|地理图型,多图组合,可组合官方图表与自定义图表,CASE-0001;CASE-0006,partial,混合型描述多图表组合而非独立数据逻辑；完整布局组合仍需单独验收
+02,文字型列表型 Informational-List,字母表型|编目型,列表/排序图,官方 Bar chart,CASE-0005,verified,以州名字母顺序组织条目并以人口作附属量值
+03,时间轴型 Timeline,编年型,顺序时间图,自定义 Ordered stages；需真实日期时另用 Line chart,CASE-0002,partial,CASE-0002 有阶段顺序但无日期或时长；不能伪称为时间刻度轴
+04,示意图型 How-to,编年型|层级型,步骤示意,自定义步骤图+图文排版,无,not-tested,当前无真实 How-to 原图案例；阶段顺序图只能验证步骤顺序技术
+05,流程图型 Process,编年型,流程/关系图,自定义 Ordered stages + 官方 Sankey,CASE-0002,verified,关系边的 link_weight=1 是结构单位，不是业务流量
+06,比较型 Comparison,编目型,类别比较,官方 Bar chart,CASE-0003,verified,四大 Census Region 汇总人口并按总量比较
+07,地标型 Location,地理图型,地理编码图,自定义 State choropleth,CASE-0006,verified,使用 FIPS 与州界拓扑连接；颜色表示人口总量而非密度
+08,图片式 Photo-graphic,任一主逻辑,照片+数据叠加,图表导出后外部合成,无,not-tested,RAWGraphs 本身不生成摄影内容
+09,层级表现型 Hierarchical,层级型,树图/矩形树图,官方 Treemap,CASE-0004,verified,Region→Division→State；面积编码人口总量
+10,单一图表型 Single-Chart,任一主逻辑,单图,官方或自定义 RAWGraphs 图表,CASE-0003;CASE-0004;CASE-0005;CASE-0006,verified,这是画面数量/表现方式标签，不是基础信息逻辑
+11,文字可视化 Visualized-Text,字母表型|编目型|编年型,文字编码,图表标签+排版,CASE-0005,partial,当前只验证索引标签；排版型文字构成需新增独立案例
+12,解剖型 Anatomical,层级型,部件/整体标注,需自定义图形或外部矢量编辑,无,not-tested,需有真实解剖对象、部件层级与合法图像/模型来源
+13,视觉简历 Visual-Resume,编年型|层级型,时间经历+层级信息,多视图/外部排版,无,not-tested,需真实履历授权与时间记录
+14,手稿型 Hand-drawn,任一主逻辑,媒介/风格叠加,SVG 导出后手绘或矢量处理,无,not-tested,手绘是媒介风格，不是数据关系
+15,编年编目复合型 Hybrid,编年型+编目型,多维组合,多视图组合,CASE-0001,partial,需同一案例中时间与类别关系同时有证据；CASE-0001 仅作为混合布局参考，不证明编年维度
+16,三维型 3D,任一主逻辑,三维空间呈现,外部 3D 工具/后处理,无,not-tested,RAWGraphs 当前工作台不生成 3D 场景
+17,词云信息图 Word-Cloud,编目型,词频/类别大小,需新增自定义 Word Cloud 图表,无,not-tested,当前版本未实现词云图，不将 Treemap 或文本排版冒充词云
