@@ -1,0 +1,15 @@
+record_id,object,attribute,numeric_value,unit,category_value
+c01,Hubble,mirror_diameter,2.4,m,
+c02,Webb,mirror_diameter,6.5,m,
+c03,Hubble,distance_to_earth,570,km,
+c04,Webb,distance_to_earth,1500000,km,
+c05,Hubble,lookback_time,12.5,billion_year,
+c06,Webb,lookback_time,13.5,billion_year,
+c07,Hubble,serviceable,,,yes
+c08,Webb,serviceable,,,no
+c09,Hubble,band,,,ultraviolet
+c10,Hubble,band,,,visible
+c11,Hubble,band,,,partial_near_infrared
+c12,Webb,band,,,near_infrared
+c13,Webb,band,,,mid_infrared
+c14,Webb,mirror_segments,18,count,

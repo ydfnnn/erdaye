@@ -1,0 +1,16 @@
+feature_id,feature_name,feature_type,geometry_id,source_view
+r01,Waterloo Road,road,path_r01,detail_tile_12_4_2
+r02,Stamford Street,road,path_r02,detail_tile_12_4_2
+r03,Blackfriars Road,road,path_r03,detail_tile_12_4_2
+r04,The Cut,road,path_r04,detail_tile_12_4_2
+r05,Union Street,road,path_r05,detail_tile_12_4_2
+r06,Webber Street,road,path_r06,detail_tile_12_4_2
+r07,Ufford Street,road,path_r07,detail_tile_12_4_2
+r08,Cornwall Road,road,path_r08,detail_tile_12_4_2
+r09,Roupell Street,road,path_r09,detail_tile_12_4_2
+r10,Whittlesey Street,road,path_r10,detail_tile_12_4_2
+r11,Wootton Street,road,path_r11,detail_tile_12_4_2
+r12,Windmill Walk,road,path_r12,detail_tile_12_4_2
+r13,Short Street,road,path_r13,detail_tile_12_4_2
+r14,Dolben Street,road,path_r14,detail_tile_12_4_2
+r15,Great Suffolk Street,road,path_r15,detail_tile_12_4_2

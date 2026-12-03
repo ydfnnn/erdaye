@@ -1,0 +1,57 @@
+component_id,component_label,agency,figure_id
+iss01,Service Module (SM),Roscosmos,fig_iss01
+iss02,MRM 2,Roscosmos,fig_iss02
+iss03,Multipurpose Laboratory Module (MLM),Roscosmos,fig_iss03
+iss04,Russian Node Module,Roscosmos,fig_iss04
+iss05,Functional Cargo Block (FGB),Roscosmos,fig_iss05
+iss06,Pressurized Mating Adapter (PMA) 1,,fig_iss06
+iss07,Mini-Research Module (MRM) 1,Roscosmos,fig_iss07
+iss08,MLM Airlock,Roscosmos,fig_iss08
+iss09,Mobile Servicing System (MSS),CSA,fig_iss09
+iss10,ELC 3,,fig_iss10
+iss11,P1 ITS,,fig_iss11
+iss12,ELC 1,,fig_iss12
+iss13,AMS,,fig_iss13
+iss14,ELC 2,,fig_iss14
+iss15,S3/S4 ITS,,fig_iss15
+iss16,3A IROSA,,fig_iss16
+iss17,1B IROSA,,fig_iss17
+iss18,1A IROSA,,fig_iss18
+iss19,S5 ITS,,fig_iss19
+iss20,S6 ITS,,fig_iss20
+iss21,ELC 4,,fig_iss21
+iss22,ESP 3,,fig_iss22
+iss23,S1 ITS,,fig_iss23
+iss24,Enhanced Integrated Boom Assembly (EIBA),,fig_iss24
+iss25,S0 ITS,,fig_iss25
+iss26,Z1 ITS,,fig_iss26
+iss27,P3/P4 ITS,,fig_iss27
+iss28,P5 ITS,,fig_iss28
+iss29,P6 ITS,,fig_iss29
+iss30,Port Photovoltaic Arrays with IPA,,fig_iss30
+iss31,Starboard Photovoltaic Arrays with IPA,,fig_iss31
+iss32,Airlock,,fig_iss32
+iss33,ESP 2,,fig_iss33
+iss34,Port HRS Radiator,,fig_iss34
+iss35,Starboard HRS Radiator,,fig_iss35
+iss36,Node 1,,fig_iss36
+iss37,BEAM,,fig_iss37
+iss38,NanoRacks Bishop Airlock,,fig_iss38
+iss39,Permanent Multipurpose Module (PMM),,fig_iss39
+iss40,U.S. Lab,,fig_iss40
+iss41,Columbus Orbital Facility,ESA,fig_iss41
+iss42,Cupola,,fig_iss42
+iss43,ESP 1,,fig_iss43
+iss44,PMA 3,,fig_iss44
+iss45,JEM ELM PS,JAXA,fig_iss45
+iss46,JEM Exposed Facility,JAXA,fig_iss46
+iss47,JEM Pressurized Module,JAXA,fig_iss47
+iss48,Node 2,,fig_iss48
+iss49,PMA 2,,fig_iss49
+iss50,Bartolomeo,ESA,fig_iss50
+iss51,IDA 2,,fig_iss51
+iss52,IDA 3,,fig_iss52
+iss53,Node 3,,fig_iss53
+iss54,2B IROSA,,fig_iss54
+iss55,4B IROSA,,fig_iss55
+iss56,4A IROSA,,fig_iss56

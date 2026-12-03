@@ -1,0 +1,5 @@
+layer_id,radial_order,label,state_explicit,figure_id
+layer1,1,Crust,,fig_layer1
+layer2,2,Mantle,,fig_layer2
+layer3,3,Outer Core,,fig_layer3
+layer4,4,Solid Inner Core,solid,fig_layer4

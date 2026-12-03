@@ -1,0 +1,45 @@
+group_id,item,display_order,value,unit
+venue_type,Airport Gates,1,9,count
+venue_type,Terminals,2,7,count
+venue_type,Airports,3,6,count
+venue_type,American Restaurants,4,4,count
+venue_type,Coffee Shops,5,4,count
+weather,Clear,1,38,day
+weather,Overcast,2,20,day
+weather,Partly Cloudy,3,8,day
+weather,Scattered Clouds,4,8,day
+weather,Mostly Cloudy,5,5,day
+photo_place,Virgin Gorda,1,291,count
+photo_place,Brooklyn,2,141,count
+photo_place,Mammoth Lakes,3,32,count
+photo_place,Amsterdam,4,30,count
+photo_place,Zeist,5,21,count
+music_artist,Lorde,1,25,hour
+music_artist,Sunus,2,24,hour
+music_artist,Drake,3,23,hour
+music_artist,Interpol,4,16,hour
+music_artist,Bradford Cox,5,12,hour
+video_type,Drama,1,17,hour
+video_type,Reality TV,2,12,hour
+video_type,Sitcom,3,7,hour
+video_type,Action Adventure,4,2,hour
+video_type,Documentary,5,1,hour
+computing_app,Numbers,1,114,hour
+computing_app,InDesign,2,71,hour
+computing_app,Mail,3,65,hour
+computing_app,Processing,4,61,hour
+computing_app,Facebook,5,37,hour
+sleep_stage,Light,1,301,hour
+sleep_stage,REM,2,125,hour
+sleep_stage,Deep,3,89,hour
+sleep_stage,Unknown,4,2,hour
+sleep_stage,Interrupted,5,1,hour
+transit_mode,Car,1,52,hour
+transit_mode,Airplane,2,33,hour
+transit_mode,Subway,3,9,hour
+transit_mode,Bus,4,3,hour
+transit_mode,Boat,5,3,hour
+activity_type,Walking,1,45,hour
+activity_type,Downhill Skiing,2,12,hour
+activity_type,Running,3,44,minute
+activity_type,Cycling,4,17,minute

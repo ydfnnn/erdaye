@@ -1,0 +1,60 @@
+person_id,name_on_chart,category_band,svg_x_start,svg_x_end,svg_y,uncertain_start,uncertain_end
+p001,Thucydides,Learning,1839,2419,1858,0,0
+p002,Sallust,Learning,4603,4999,1935,0,0
+p003,Polybius,Learning,3737,4330,1939,0,0
+p004,Herodotus,Learning,1745,2271,1947,0,1
+p005,Demosthenes,Learning,2491,2931,1948,0,0
+p006,Aristarchus,Learning,3591,4112,2025,0,0
+p007,Livy,Learning,4797,5356,2027,0,0
+p008,Anacreon,Learning,1206,1831,2028,0,0
+p009,Xenophon,Learning,2000,2654,2032,0,0
+p010,Plautus,Learning,3695,3892,2114,1,0
+p011,Ovid,Learning,4925,5353,2116,0,0
+p012,Theocritus,Learning,3233,3419,2118,1,1
+p013,Aristophanes,Learning,2231,2436,2120,1,1
+p014,Virgil,Learning,4721,5102,2200,0,0
+p015,Pindar,Learning,1476,2109,2204,0,0
+p016,Plato,Learning,2170,2745,2205,0,0
+p017,Thales,Learning,653,1326,2209,0,0
+p018,Terence,Learning,3838,4089,2209,0,0
+p019,Euclid,Learning,2992,3150,2210,1,1
+p020,Horace,Learning,4756,5180,2280,0,0
+p021,Ennius,Learning,3515,4016,2289,0,0
+p022,Aristotle,Learning,2460,2934,2291,0,0
+p023,Sophocles,Learning,1654,2316,2292,0,0
+p024,Lucretius,Learning,4522,4848,2366,0,0
+p025,Pythagoras,Learning,1148,1665,2378,0,0
+p026,Hippocrates,Learning,1918,2637,2382,0,0
+p027,Epicurus,Learning,2770,3299,2382,0,0
+p028,Catullus,Learning,4612,4955,2452,0,0
+p029,Zeno Stoicus,Learning,2620,3341,2464,0,0
+p030,Socrates,Learning,1844,2361,2466,0,0
+p031,Mithridates,Statesmen,4256,4788,2574,0,0
+p032,Agesilaus,Statesmen,2050,2651,2586,0,0
+p033,Aratus,Statesmen,3255,3717,2589,0,0
+p034,Cicero,Statesmen,4463,4924,2655,0,0
+p035,Cyrus,Statesmen,946,1458,2661,0,0
+p036,Philopoemen,Statesmen,3413,3909,2666,0,0
+p037,Pericles,Statesmen,1642,2149,2670,0,0
+p038,Philip,Statesmen,2454,2805,2670,0,0
+p039,Pompey,Statesmen,4460,4901,2736,0,0
+p040,Miltiades,Statesmen,1505,1718,2748,1,0
+p041,Alcibiades,Statesmen,1984,2297,2752,0,0
+p042,Alexander,Statesmen,2692,2919,2756,0,0
+p043,J. Caesar,Statesmen,4516,4936,2814,0,0
+p044,Cato Censor,Statesmen,3568,4185,2830,0,0
+p045,Agis,Statesmen,3353,3519,2832,0,0
+p046,Solon,Statesmen,713,1291,2834,0,0
+p047,Dionysius,Statesmen,2530,2764,2837,1,1
+p048,Themistocles,Statesmen,1530,2014,2840,0,0
+p049,Brutus,Statesmen,4584,4935,2898,0,0
+p050,T. Gracchus,Statesmen,4063,4288,2904,1,0
+p051,Pyrrhus,Statesmen,3043,3280,2920,0,0
+p052,Cimon,Statesmen,1639,2013,2923,0,0
+p053,Epaminondas,Statesmen,2374,2634,2924,1,0
+p054,Augustus,Statesmen,4785,5336,2984,0,0
+p055,Sylla,Statesmen,4230,4671,2986,0,0
+p056,Scipio Af.,Statesmen,3551,3924,2996,0,0
+p057,Camillus,Statesmen,2047,2622,3007,0,0
+p058,Marius,Statesmen,4112,4616,3068,0,0
+p059,Hannibal,Statesmen,3460,3916,3078,0,0

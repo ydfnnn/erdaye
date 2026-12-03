@@ -1,0 +1,12 @@
+event_id,sequence,offset_value,offset_unit,event,phase,time_reference,figure_id
+e01,1,-55,day,抵达 Pariacabo 港,assembly,planned_launch,fig_e01
+e02,2,-29,day,主级置于发射台,assembly,planned_launch,fig_e02
+e03,3,-7,day,Webb 安装于 Ariane 5,assembly,planned_launch,fig_e03
+e04,4,-6,day,封装整流罩,assembly,planned_launch,fig_e04
+e05,5,-1,day,转运至发射台,assembly,planned_launch,fig_e05
+e06,6,0,minute,法属圭亚那发射,launch,planned_launch,fig_e06
+e07,7,2,minute,助推器分离,launch,planned_launch,fig_e07
+e08,8,3,minute,整流罩分离,launch,planned_launch,fig_e08
+e09,9,9,minute,主级分离,launch,planned_launch,fig_e09
+e10,10,27,minute,航天器分离,en_route,planned_launch,fig_e10
+e11,11,30,minute,ESA 跟踪早期轨道,en_route,planned_launch,fig_e11

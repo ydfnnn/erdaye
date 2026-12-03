@@ -1,0 +1,4 @@
+symbol_id,relationship,ordinal_order,texture,unit_events,event_definition
+triangle_blank,stranger,1,unfilled,1,verbal_thank_you
+triangle_light,acquaintance,2,light_hatching,1,verbal_thank_you
+triangle_dense,very_close,3,dense_hatching,1,verbal_thank_you

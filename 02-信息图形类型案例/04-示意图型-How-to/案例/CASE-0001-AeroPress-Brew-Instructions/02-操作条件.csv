@@ -1,0 +1,7 @@
+condition_id,step_id,brew_type,parameter,value,unit
+hot_temp,s06,hot,water_temperature,80,degC
+hot_stir,s07,hot,stir_time,10,second
+cold_stir,s07,cold,stir_time,1,minute
+americano_volume,s10,americano,final_drink_volume,237,mL
+latte_volume,s10,latte,final_drink_volume,237,mL
+cold_volume,s10,cold,final_drink_volume,237,mL

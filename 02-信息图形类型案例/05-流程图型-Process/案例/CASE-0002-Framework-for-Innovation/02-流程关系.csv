@@ -1,0 +1,7 @@
+source_phase,target_phase,edge_type
+d1,d2,main_progress
+d2,d3,main_progress
+d3,d4,main_progress
+d2,d1,iteration_schematic
+d4,d3,iteration_schematic
+d4,d1,iteration_schematic

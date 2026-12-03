@@ -1,0 +1,16 @@
+metric_id,period,value,unit,figure_id
+unique_locations,2014-Q1,134,count,fig_unique_locations
+days_at_home,2014-Q1,67,day,fig_days_at_home
+days_away,2014-Q1,23,day,fig_days_away
+median_temperature,2014-Q1,37,degF,fig_median_temperature
+photos,2014-Q1,685,count,fig_photos
+music,2014-Q1,11.5,day,fig_music
+videos,2014-Q1,1.6,day,fig_videos
+computing,2014-Q1,32.3,day,fig_computing
+sleep,2014-Q1,26.3,day,fig_sleep
+transit,2014-Q1,4.2,day,fig_transit
+activity,2014-Q1,2.4,day,fig_activity
+median_heart_rate,2014-Q1,57,bpm,fig_median_heart_rate
+median_weight,2014-Q1,158.8,lb,fig_median_weight
+detectable_blood_alcohol,2014-Q1,0.038,percent,fig_detectable_blood_alcohol
+driving_distance,2014-Q1,450,mile,fig_driving_distance

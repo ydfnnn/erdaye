@@ -1,0 +1,5 @@
+condition_id,principle_id,parameter,operator,value,unit
+cooking,p3,food_temperature,reach,70,degC
+room_time,p4,room_storage_duration,maximum,2,hour
+cold,p4,cold_storage_temperature,below,5,degC
+hot,p4,hot_holding_temperature,above,60,degC

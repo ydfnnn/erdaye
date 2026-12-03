@@ -85,3 +85,7 @@ ISOTYPE 的关键不只是“画风相同的扁平图标”，而是**借助标�
 4. Christopher Burke，*Talking pictures (Isotype)*，Eye Magazine（2008）：https://www.eyemagazine.com/feature/article/talking-pictures1
 
 **本项目当前状态：** 已建立独立研究目录、专项案例库 `03-案例库/` 与拆解模板，等待通过多轮对话推敲后逐步收入经核实的原作与图符案例。
+
+## 2026-12-03｜当代象形单位转译
+
+[08-CASE-0001｜Apple Fruit Drink 350 mL：含糖量展示页](../02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-0001-Apple-Fruit-Drink-350mL/06-ISOTYPE分析.md) 将真实产品识别与固定 4g/茶匙重复计量分开。35.7÷4=8.925，展示约9个，必须保留取整。手绘抽象三角、器具插图和一般图标不能因此一概判为 ISOTYPE。

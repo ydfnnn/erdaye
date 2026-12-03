@@ -1,0 +1,9 @@
+period_id,location,start_year,end_year,date_qualifier,figure_id
+p1,Fremont and Silicon Valley,,1994,source_mark_gt,fig_p1
+p2,San Francisco,1995,1998,,fig_p2
+p3,Fremont and Silicon Valley,1999,2000,,fig_p3
+p4,Chicago,2001,2003,,fig_p4
+p5,Sarasota,2003,2006,,fig_p5
+p6,Portland,2007,2011,,fig_p6
+p7,Los Angeles,2011,2021,,fig_p7
+p8,Oceanside,2022,,open_ended,fig_p8

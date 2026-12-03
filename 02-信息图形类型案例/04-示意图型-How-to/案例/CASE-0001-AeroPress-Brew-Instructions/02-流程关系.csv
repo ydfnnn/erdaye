@@ -1,0 +1,10 @@
+source_step,target_step,relation
+s01,s02,recommended_next
+s02,s03,recommended_next
+s03,s04,recommended_next
+s04,s05,recommended_next
+s05,s06,recommended_next
+s06,s07,recommended_next
+s07,s08,recommended_next
+s08,s09,recommended_next
+s09,s10,recommended_next
