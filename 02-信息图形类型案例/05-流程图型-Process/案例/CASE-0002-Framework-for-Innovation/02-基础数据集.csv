@@ -1,5 +1,0 @@
-phase_id,sequence,phase,thinking_mode,figure_id
-d1,1,Discover,diverge,fig_d1
-d2,2,Define,converge,fig_d2
-d3,3,Develop,diverge,fig_d3
-d4,4,Deliver,converge,fig_d4
