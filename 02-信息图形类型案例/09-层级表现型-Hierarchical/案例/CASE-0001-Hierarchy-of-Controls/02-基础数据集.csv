@@ -1,6 +1,0 @@
-level_id,rank,control,description,figure_id
-l1,1,Elimination,Physically remove the hazard,fig_l1
-l2,2,Substitution,Replace the hazard,fig_l2
-l3,3,Engineering Controls,Isolate people from the hazard,fig_l3
-l4,4,Administrative Controls,Change the way people work,fig_l4
-l5,5,PPE,Protect the worker with personal protective equipment,fig_l5
