@@ -1,0 +1,7 @@
+sequence,stage,printed_stage_number,resource_id
+1,Nile river & Rain,,05-case-0003_t01_r001
+2,250 meters deep,,05-case-0003_t01_r002
+3,Coagulation,1,05-case-0003_t01_r003
+4,Filtration,2,05-case-0003_t01_r004
+5,Disinfection,3,05-case-0003_t01_r005
+6,Storage and distribution,,05-case-0003_t01_r006

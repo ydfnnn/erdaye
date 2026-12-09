@@ -1,0 +1,5 @@
+region,civilization,start_year,end_year,era,resource_id
+China,Tang Dynasty,618,907,CE,15-case-0001_t01_r001
+China,Yuan Dynasty,1271,1368,CE,15-case-0001_t01_r002
+China,Ming Dynasty,1368,1644,CE,15-case-0001_t01_r003
+China,Qing Dynasty,1644,1912,CE,15-case-0001_t01_r004

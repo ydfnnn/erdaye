@@ -1,0 +1,6 @@
+flow_type,color_family,resource_id
+raw_water,near_black,05-case-0002_t02_r001
+potable_water,blue,05-case-0002_t02_r002
+waste_water,red,05-case-0002_t02_r003
+recycled_water,purple,05-case-0002_t02_r004
+storm_water,gray,05-case-0002_t02_r005

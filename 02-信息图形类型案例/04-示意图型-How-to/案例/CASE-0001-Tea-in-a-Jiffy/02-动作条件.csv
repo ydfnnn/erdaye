@@ -1,0 +1,4 @@
+sequence,parameter,value,unit,resource_id
+3,hot_water_fraction,0.75,cup,04-case-0001_t02_r001
+3,steep_duration,5,minute,04-case-0001_t02_r002
+4,milk_fraction,0.25,cup,04-case-0001_t02_r003

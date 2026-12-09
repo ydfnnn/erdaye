@@ -1,0 +1,10 @@
+activity,total_minutes,unit,resource_id
+Sleeping,3031,minute,14-case-0001_t02_r001
+Working,2223,minute,14-case-0001_t02_r002
+Travelling to get somewhere,973,minute,14-case-0001_t02_r003
+Personal maintenance,511,minute,14-case-0001_t02_r004
+Internet,480,minute,14-case-0001_t02_r005
+Consuming traditional media,420,minute,14-case-0001_t02_r006
+Shopping,337,minute,14-case-0001_t02_r007
+Cleaning and tidying house,167,minute,14-case-0001_t02_r008
+Attending live performance,109,minute,14-case-0001_t02_r009

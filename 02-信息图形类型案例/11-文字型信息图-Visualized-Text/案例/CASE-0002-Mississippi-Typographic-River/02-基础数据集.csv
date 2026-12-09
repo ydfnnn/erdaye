@@ -1,0 +1,13 @@
+feature_name,feature_type,geometry_id,resource_id
+Minneapolis,city,geo_01,11-case-0002_t01_r001
+St. Paul,city,geo_02,11-case-0002_t01_r002
+St. Louis,city,geo_03,11-case-0002_t01_r003
+Memphis,city,geo_04,11-case-0002_t01_r004
+New Orleans,city,geo_05,11-case-0002_t01_r005
+Chippewa River,tributary,geo_06,11-case-0002_t01_r006
+Illinois River,tributary,geo_07,11-case-0002_t01_r007
+Missouri River,tributary,geo_08,11-case-0002_t01_r008
+Ohio River,tributary,geo_09,11-case-0002_t01_r009
+Arkansas River,tributary,geo_10,11-case-0002_t01_r010
+Yazoo River,tributary,geo_11,11-case-0002_t01_r011
+Gulf of Mexico,receiving_water,geo_12,11-case-0002_t01_r012

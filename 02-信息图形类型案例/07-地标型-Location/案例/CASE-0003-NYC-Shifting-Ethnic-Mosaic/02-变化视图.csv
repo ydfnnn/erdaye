@@ -1,0 +1,7 @@
+view_id,population_group,comparison_start_year,comparison_end_start_year,comparison_end_end_year,resource_id
+v1,Native whites,2000,2005,2009,07-case-0003_t02_r001
+v2,Native blacks,2000,2005,2009,07-case-0003_t02_r002
+v3,East Asians,2000,2005,2009,07-case-0003_t02_r003
+v4,Latin America,2000,2005,2009,07-case-0003_t02_r004
+v5,South Asians,2000,2005,2009,07-case-0003_t02_r005
+v6,Caribbean,2000,2005,2009,07-case-0003_t02_r006

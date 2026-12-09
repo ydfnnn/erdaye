@@ -1,0 +1,7 @@
+source_component,target_component,relation,resource_id
+reservoir,descending_pipe,water_path,12-case-0001_t02_r001
+descending_pipe,one_way_valve,water_path,12-case-0001_t02_r002
+one_way_valve,resistive_coil,water_path,12-case-0001_t02_r003
+resistive_coil,rising_pipe,water_path,12-case-0001_t02_r004
+rising_pipe,grounds_basket,water_path,12-case-0001_t02_r005
+grounds_basket,coffee_pot,water_path,12-case-0001_t02_r006

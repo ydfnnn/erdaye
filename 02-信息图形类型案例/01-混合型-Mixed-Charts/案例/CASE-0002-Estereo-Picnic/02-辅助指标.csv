@@ -1,0 +1,6 @@
+edition_year,metric,value,unit,resource_id
+2018,stages,3,stage,01-case-0002_t03_r001
+2018,artists_total,55,artist,01-case-0002_t03_r002
+2018,artists_international,30,artist,01-case-0002_t03_r003
+2018,artists_national,25,artist,01-case-0002_t03_r004
+2018,investment,3,million_dollar_unspecified,01-case-0002_t03_r005

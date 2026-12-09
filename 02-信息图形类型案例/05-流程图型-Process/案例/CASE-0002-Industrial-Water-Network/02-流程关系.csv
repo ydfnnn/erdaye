@@ -1,0 +1,10 @@
+source_id,target_id,flow_type,resource_id
+n02,n03,raw_water,05-case-0002_t03_r001
+n03,n04,raw_water,05-case-0002_t03_r002
+n04,n08,potable_water,05-case-0002_t03_r003
+n08,n09,potable_water,05-case-0002_t03_r004
+n08,n10,potable_water,05-case-0002_t03_r005
+n05,n14,waste_water,05-case-0002_t03_r006
+n14,n15,waste_water,05-case-0002_t03_r007
+n15,n07,recycled_water,05-case-0002_t03_r008
+n07,n11,recycled_water,05-case-0002_t03_r009

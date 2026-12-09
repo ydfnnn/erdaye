@@ -1,0 +1,6 @@
+rank,control,description,resource_id
+1,Elimination,Physically remove the hazard,09-case-0001_t01_r001
+2,Substitution,Replace the hazard,09-case-0001_t01_r002
+3,Engineering controls,Isolate people from the hazard,09-case-0001_t01_r003
+4,Administrative controls,Change the way people work,09-case-0001_t01_r004
+5,PPE,Protect the worker with personal protective equipment,09-case-0001_t01_r005

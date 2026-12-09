@@ -1,0 +1,6 @@
+metric,value,unit,resource_id
+photographs_taken,2721,photo,01-case-0003_t01_r001
+posted_to_flickr,5.8,percent,01-case-0003_t01_r002
+flickr_views,4820,view,01-case-0003_t01_r003
+cat_photos,49,photo,01-case-0003_t01_r004
+digital_to_analogue,37,ratio_to_1,01-case-0003_t01_r005

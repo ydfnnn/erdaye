@@ -1,0 +1,18 @@
+node_id,node_label,resource_id
+n01,Storm water capture and transmission,05-case-0002_t01_r001
+n02,Freshwater storage,05-case-0002_t01_r002
+n03,Raw water transmission,05-case-0002_t01_r003
+n04,Water treatment,05-case-0002_t01_r004
+n05,Industrial processes,05-case-0002_t01_r005
+n06,Irrigation systems,05-case-0002_t01_r006
+n07,Recycled water transmission,05-case-0002_t01_r007
+n08,Potable water transmission,05-case-0002_t01_r008
+n09,Commercial potable water distribution,05-case-0002_t01_r009
+n10,Domestic potable water distribution,05-case-0002_t01_r010
+n11,Domestic and commercial recycled water users,05-case-0002_t01_r011
+n12,Storm water storage system,05-case-0002_t01_r012
+n13,Desalination plant,05-case-0002_t01_r013
+n14,Waste water transmission,05-case-0002_t01_r014
+n15,Waste treatment water,05-case-0002_t01_r015
+n16,Inlet,05-case-0002_t01_r016
+n17,Outfall,05-case-0002_t01_r017

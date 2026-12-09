@@ -1,0 +1,6 @@
+parameter,value,unit,context,resource_id
+well_depth,250,m,250 meters deep段落,05-case-0003_t02_r001
+large_box_bottles,12,bottle,储存分配段1.5L box,05-case-0003_t02_r002
+large_bottle_volume,1.5,L,储存分配段,05-case-0003_t02_r003
+small_box_bottles,20,bottle,储存分配段600ml box,05-case-0003_t02_r004
+small_bottle_volume,600,mL,储存分配段,05-case-0003_t02_r005

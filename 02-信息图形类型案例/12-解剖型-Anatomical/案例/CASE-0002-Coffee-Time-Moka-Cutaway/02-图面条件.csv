@@ -1,0 +1,5 @@
+parameter,value,unit,status,resource_id
+duration,3,minute,printed,12-case-0002_t02_r001
+water_volume,200,mL,printed,12-case-0002_t02_r002
+temperature,100,degC,printed,12-case-0002_t02_r003
+coffee_powder,3,cup,printed_ambiguous,12-case-0002_t02_r004

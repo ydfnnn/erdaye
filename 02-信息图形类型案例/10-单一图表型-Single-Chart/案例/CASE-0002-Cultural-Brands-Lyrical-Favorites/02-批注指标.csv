@@ -1,0 +1,6 @@
+year,metric,value,unit,comparison,resource_id
+1998,brands_referenced,8,brand,weekly charts corpus,10-case-0002_t02_r001
+2009,leading_brands,2,brand,Gucci and Louis Vuitton,10-case-0002_t02_r002
+2009,other_brands_compared,11,brand,less than leading two combined,10-case-0002_t02_r003
+2018,brands_name_checked,39,brand,led by Patek Philippe,10-case-0002_t02_r004
+,other_brands_ever_appeared,57,brand,whole chart period,10-case-0002_t02_r005

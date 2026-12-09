@@ -1,0 +1,11 @@
+group,neighborhood,value,unit,resource_id
+Dominican,Washington Heights,46,percent,07-case-0003_t01_r001
+Filipino,Forest Hills,44,percent,07-case-0003_t01_r002
+Korean,Fresh Meadows,2149,person,07-case-0003_t01_r003
+Mexican,Corona,1885,person,07-case-0003_t01_r004
+Chinese,Chinatown,63,percent,07-case-0003_t01_r005
+Haitian,Flatbush,1306,person,07-case-0003_t01_r006
+Pakistani,Parkville,532,person,07-case-0003_t01_r007
+Ukrainian Russian Uzbek combined,Brighton Beach,84,percent,07-case-0003_t01_r008
+native Whites,Breezy Point,95,percent,07-case-0003_t01_r009
+native Blacks,Bedford-Stuyvesant,89,percent,07-case-0003_t01_r010

@@ -1,0 +1,23 @@
+planet,gas,resource_id
+Mars,acetylene,06-case-0001_t02_r001
+Mars,carbon monoxide,06-case-0001_t02_r002
+Mars,krypton,06-case-0001_t02_r003
+Mars,methane,06-case-0001_t02_r004
+Mars,neon,06-case-0001_t02_r005
+Mars,nitrogen oxide,06-case-0001_t02_r006
+Mars,oxygen,06-case-0001_t02_r007
+Mars,ozone,06-case-0001_t02_r008
+Mars,water vapour,06-case-0001_t02_r009
+Mars,xenon,06-case-0001_t02_r010
+Earth,argon,06-case-0001_t02_r011
+Earth,carbon dioxide,06-case-0001_t02_r012
+Earth,helium,06-case-0001_t02_r013
+Earth,hydrogen,06-case-0001_t02_r014
+Earth,krypton,06-case-0001_t02_r015
+Earth,methane,06-case-0001_t02_r016
+Earth,neon,06-case-0001_t02_r017
+Earth,nitrous oxide,06-case-0001_t02_r018
+Earth,ozone,06-case-0001_t02_r019
+Earth,sulphur dioxide,06-case-0001_t02_r020
+Earth,water vapour,06-case-0001_t02_r021
+Earth,xenon,06-case-0001_t02_r022

@@ -1,0 +1,7 @@
+planet,gas,proportion,unit,resource_id
+Mars,carbon dioxide,96,percent_by_volume,06-case-0001_t01_r001
+Mars,argon,1.9,percent_by_volume,06-case-0001_t01_r002
+Mars,nitrogen,1.9,percent_by_volume,06-case-0001_t01_r003
+Earth,oxygen,20.9,percent_by_volume,06-case-0001_t01_r004
+Earth,nitrogen,78.1,percent_by_volume,06-case-0001_t01_r005
+Earth,argon,0.93,percent_by_volume,06-case-0001_t01_r006

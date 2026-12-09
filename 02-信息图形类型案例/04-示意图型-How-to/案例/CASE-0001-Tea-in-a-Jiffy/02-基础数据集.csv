@@ -1,0 +1,7 @@
+sequence,action_summary,node_type,resource_id
+1,烧开水,numbered_step,04-case-0001_t01_r001
+2,杯中放茶包并按口味加糖,numbered_step,04-case-0001_t01_r002
+3,加热水并浸泡,numbered_step,04-case-0001_t01_r003
+4,取出茶包并加奶,numbered_step,04-case-0001_t01_r004
+5,用勺搅拌,numbered_step,04-case-0001_t01_r005
+6,Enjoy成品展示,result,04-case-0001_t01_r006

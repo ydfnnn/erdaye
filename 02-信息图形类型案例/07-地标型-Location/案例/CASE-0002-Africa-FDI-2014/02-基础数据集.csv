@@ -1,0 +1,31 @@
+country,metric,value,unit,resource_id
+Morocco,project_share,9.1,percent,07-case-0002_t01_r001
+Morocco,project_change_2014_vs_2013,52.3,percent,07-case-0002_t01_r002
+Algeria,project_share,1.8,percent,07-case-0002_t01_r003
+Algeria,project_change_2014_vs_2013,-18.8,percent,07-case-0002_t01_r004
+Tunisia,project_share,1.5,percent,07-case-0002_t01_r005
+Tunisia,project_change_2014_vs_2013,-42.1,percent,07-case-0002_t01_r006
+Egypt,project_share,9.7,percent,07-case-0002_t01_r007
+Egypt,project_change_2014_vs_2013,61.4,percent,07-case-0002_t01_r008
+Ghana,project_share,5.3,percent,07-case-0002_t01_r009
+Ghana,project_change_2014_vs_2013,-32.8,percent,07-case-0002_t01_r010
+Cote d'Ivoire,project_share,2,percent,07-case-0002_t01_r011
+Cote d'Ivoire,project_change_2014_vs_2013,-11.8,percent,07-case-0002_t01_r012
+Nigeria,project_share,6.7,percent,07-case-0002_t01_r013
+Nigeria,project_change_2014_vs_2013,-16.9,percent,07-case-0002_t01_r014
+Ethiopia,project_share,4.4,percent,07-case-0002_t01_r015
+Ethiopia,project_change_2014_vs_2013,88.2,percent,07-case-0002_t01_r016
+Uganda,project_share,3.1,percent,07-case-0002_t01_r017
+Uganda,project_change_2014_vs_2013,-11.5,percent,07-case-0002_t01_r018
+Kenya,project_share,8.5,percent,07-case-0002_t01_r019
+Kenya,project_change_2014_vs_2013,-12.7,percent,07-case-0002_t01_r020
+Tanzania,project_share,2.7,percent,07-case-0002_t01_r021
+Tanzania,project_change_2014_vs_2013,-20,percent,07-case-0002_t01_r022
+Rwanda,project_share,1.5,percent,07-case-0002_t01_r023
+Rwanda,project_change_2014_vs_2013,-21.4,percent,07-case-0002_t01_r024
+South Africa,project_share,16.5,percent,07-case-0002_t01_r025
+South Africa,project_change_2014_vs_2013,-17.7,percent,07-case-0002_t01_r026
+Zambia,project_share,2,percent,07-case-0002_t01_r027
+Zambia,project_change_2014_vs_2013,-40,percent,07-case-0002_t01_r028
+Mozambique,project_share,6.8,percent,07-case-0002_t01_r029
+Mozambique,project_change_2014_vs_2013,47.1,percent,07-case-0002_t01_r030

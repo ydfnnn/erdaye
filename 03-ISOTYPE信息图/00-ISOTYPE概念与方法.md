@@ -88,4 +88,15 @@ ISOTYPE 的关键不只是“画风相同的扁平图标”，而是**借助标�
 
 ## 2026-12-03｜当代象形单位转译
 
-[08-CASE-0001｜Apple Fruit Drink 350 mL：含糖量展示页](../02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-0001-Apple-Fruit-Drink-350mL/06-ISOTYPE分析.md) 将真实产品识别与固定 4g/茶匙重复计量分开。35.7÷4=8.925，展示约9个，必须保留取整。手绘抽象三角、器具插图和一般图标不能因此一概判为 ISOTYPE。
+08-CASE-0001｜Apple Fruit Drink 350 mL：含糖量展示页（历史示例，当前分支未保留该档案） 将真实产品识别与固定 4g/茶匙重复计量分开。35.7÷4=8.925，展示约9个，必须保留取整。手绘抽象三角、器具插图和一般图标不能因此一概判为 ISOTYPE。
+
+
+## 2026-12-09｜Pinterest34例知识回写
+
+仅登记图符转译/ISOTYPE-inspired，单位量缺失时不宣称严格象形统计。
+
+| 正式案例 | 经验/边界 |
+|---|---|
+| [02-CASE-0001｜The Leave No Trace Seven Principles](../02-信息图形类型案例/02-文本型信息图形-Informational-List/案例/CASE-0001-Leave-No-Trace-Seven-Principles/06-ISOTYPE分析.md) | 七条绿色标题带、圆形场景图符与黑白斜带交替；每条文字对应一项原则。 只研究海报设计，未在站外核验每项具体规定的现行版本。 |
+| [04-CASE-0001｜How to Make Tea in a Jiffy](../02-信息图形类型案例/04-示意图型-How-to/案例/CASE-0001-Tea-in-a-Jiffy/06-ISOTYPE分析.md) | 标题占左上格，5个编号动作从烧水至搅拌，底部Enjoy成品格收尾。 配方为该图推荐操作；不把示意杯身大小解释为精确容量。 |
+| [08-CASE-0001｜The Bittersweet Truth](../02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-0001-The-Bittersweet-Truth/06-ISOTYPE分析.md) | 真实白糖从勺中倾泻占中轴，左侧糖块堆列，右侧食品照片与每100g标数。 每天摄入与每100g食品含量不是同一分母；两类数据必须分表。 |

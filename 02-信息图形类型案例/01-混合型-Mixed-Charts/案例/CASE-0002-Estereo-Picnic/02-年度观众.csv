@@ -1,0 +1,10 @@
+edition_year,attendance,unit,status,resource_id
+2010,2600,person,reported,01-case-0002_t02_r001
+2011,4500,person,reported,01-case-0002_t02_r002
+2012,6000,person,reported,01-case-0002_t02_r003
+2013,25000,person,reported,01-case-0002_t02_r004
+2014,45000,person,reported,01-case-0002_t02_r005
+2015,50000,person,reported,01-case-0002_t02_r006
+2016,60000,person,reported,01-case-0002_t02_r007
+2017,65000,person,reported,01-case-0002_t02_r008
+2018,75000,person,estimated,01-case-0002_t02_r009

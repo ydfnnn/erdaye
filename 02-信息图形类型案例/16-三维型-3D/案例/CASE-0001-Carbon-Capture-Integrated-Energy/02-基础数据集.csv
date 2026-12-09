@@ -1,0 +1,31 @@
+component_number,component_label,resource_id
+1,Direct air carbon capture,16-case-0001_t01_r001
+2,Carbon storage,16-case-0001_t01_r002
+3,Purified air storage,16-case-0001_t01_r003
+4,Mechanical distribution of purified air,16-case-0001_t01_r004
+5,Carbon lung,16-case-0001_t01_r005
+6,Purified air lung,16-case-0001_t01_r006
+7,,16-case-0001_t01_r007
+8,,16-case-0001_t01_r008
+9,Fermentation,16-case-0001_t01_r009
+10,Anaerobic digester,16-case-0001_t01_r010
+11,Pre-treatment,16-case-0001_t01_r011
+12,,16-case-0001_t01_r012
+13,,16-case-0001_t01_r013
+14,Bio gas,16-case-0001_t01_r014
+15,CHP unit,16-case-0001_t01_r015
+16,,16-case-0001_t01_r016
+17,Water tank,16-case-0001_t01_r017
+18,,16-case-0001_t01_r018
+19,,16-case-0001_t01_r019
+20,,16-case-0001_t01_r020
+21,,16-case-0001_t01_r021
+22,Grit unit,16-case-0001_t01_r022
+23,,16-case-0001_t01_r023
+24,Bio filter,16-case-0001_t01_r024
+25,,16-case-0001_t01_r025
+26,Fermenter,16-case-0001_t01_r026
+27,,16-case-0001_t01_r027
+28,Barrels,16-case-0001_t01_r028
+29,Kegs,16-case-0001_t01_r029
+30,Canning packaging and capping,16-case-0001_t01_r030

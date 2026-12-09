@@ -1,0 +1,7 @@
+planet,attribute,value,unit,resource_id
+Earth,mean_distance_to_sun,150,million_km,06-case-0002_t01_r001
+Mars,mean_distance_to_sun,229,million_km,06-case-0002_t01_r002
+Earth,diameter,12756,km,06-case-0002_t01_r003
+Mars,diameter,6791,km,06-case-0002_t01_r004
+Earth,mean_temperature,14,degC,06-case-0002_t01_r005
+Mars,mean_temperature,-63,degC,06-case-0002_t01_r006

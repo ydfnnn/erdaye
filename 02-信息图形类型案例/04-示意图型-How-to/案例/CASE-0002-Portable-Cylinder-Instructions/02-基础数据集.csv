@@ -1,0 +1,6 @@
+sequence,action_summary,component,resource_id
+1,示明旋钮关闭状态,regulator_knob,04-case-0002_t01_r001
+2,示明提起调压器环并移开,regulator_ring,04-case-0002_t01_r002
+3,示明装回安全盖,safety_cap,04-case-0002_t01_r003
+4,示明搬动气瓶的手势,cylinder,04-case-0002_t01_r004
+5,示明拉开安全盖绳索并提盖,safety_cap,04-case-0002_t01_r005
