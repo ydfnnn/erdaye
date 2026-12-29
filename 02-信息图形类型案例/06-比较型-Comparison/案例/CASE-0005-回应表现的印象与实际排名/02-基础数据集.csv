@@ -1,0 +1,16 @@
+item,perceived,actual,resource_id
+Retail,1,2,06-CASE-0005-R01
+Consumer Goods,2,6,06-CASE-0005-R02
+Media Entertainment,3,15,06-CASE-0005-R03
+Nonprofit,4,13,06-CASE-0005-R04
+Internet Technology,5,5,06-CASE-0005-R05
+Travel Hospitality,6,3,06-CASE-0005-R06
+Marketing Advertising,7,9,06-CASE-0005-R07
+Education,8,10,06-CASE-0005-R08
+Real Estate,9,8,06-CASE-0005-R09
+Healthcare,10,14,06-CASE-0005-R10
+Government,11,12,06-CASE-0005-R11
+Banking Finance,12,4,06-CASE-0005-R12
+Automotive,13,11,06-CASE-0005-R13
+Utilities,14,1,06-CASE-0005-R14
+Professional Services,15,7,06-CASE-0005-R15

@@ -1,0 +1,5 @@
+item,value,unit,resource_id
+Sunlight Zone,200,m,12-CASE-0003-R01
+Twilight Zone,1000,m,12-CASE-0003-R02
+Midnight Zone,4000,m,12-CASE-0003-R03
+Zero Sunlight Zone,6000,m,12-CASE-0003-R04

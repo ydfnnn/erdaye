@@ -1,0 +1,5 @@
+item,coffee_part,low,high,resource_id
+Espresso,1,2,2,06-CASE-0004-R01
+Pour Over,1,15,16,06-CASE-0004-R02
+AeroPress,1,12,15,06-CASE-0004-R03
+French Press,1,14,15,06-CASE-0004-R04

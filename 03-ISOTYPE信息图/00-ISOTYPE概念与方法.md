@@ -102,3 +102,10 @@ ISOTYPE 的关键不只是“画风相同的扁平图标”，而是**借助标�
 | [02-CASE-0001｜The Leave No Trace Seven Principles](../02-信息图形类型案例/02-文本型信息图形-Informational-List/案例/CASE-0001-Leave-No-Trace-Seven-Principles/06-ISOTYPE分析.md) | 七条绿色标题带、圆形场景图符与黑白斜带交替；每条文字对应一项原则。 只研究海报设计，未在站外核验每项具体规定的现行版本。 |
 | [04-CASE-0001｜How to Make Tea in a Jiffy](../02-信息图形类型案例/04-示意图型-How-to/案例/CASE-0001-Tea-in-a-Jiffy/06-ISOTYPE分析.md) | 标题占左上格，5个编号动作从烧水至搅拌，底部Enjoy成品格收尾。 配方为该图推荐操作；不把示意杯身大小解释为精确容量。 |
 | [08-CASE-0001｜The Bittersweet Truth](../02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-0001-The-Bittersweet-Truth/06-ISOTYPE分析.md) | 真实白糖从勺中倾泻占中轴，左侧糖块堆列，右侧食品照片与每100g标数。 每天摄入与每100g食品含量不是同一分母；两类数据必须分表。 |
+
+## 格式塔专题｜定性剪影
+
+| 案例 | 原则 | 定性剪影 |
+|---|---|---|
+| [01-CASE-0006｜东北虎的栖息地与生态角色](../02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0006-东北虎的栖息地与生态角色/06-ISOTYPE分析.md) | G11 图底关系 | ISOTYPE-inspired。历史与较新范围以叠色提示，缺少面积尺。种群点阵含半点，未见可靠换算公式，不还原个体数。 |
+| [12-CASE-0003｜海洋分层与生物剪影](../02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-0003-海洋分层与生物剪影/06-ISOTYPE分析.md) | G11 图底关系 | ISOTYPE-inspired。分层示意。相近带高对应不同米数，不能用像素高度换算线性深度。 |

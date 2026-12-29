@@ -1,0 +1,11 @@
+symbol,atomic_number,category,resource_id
+Li,3,碱金属,02-CASE-0003-R01
+Be,4,碱土金属,02-CASE-0003-R02
+Sc,21,过渡金属,02-CASE-0003-R03
+Al,13,后过渡金属,02-CASE-0003-R04
+B,5,类金属,02-CASE-0003-R05
+H,1,其他非金属,02-CASE-0003-R06
+F,9,卤素,02-CASE-0003-R07
+He,2,稀有气体,02-CASE-0003-R08
+Ce,58,镧系,02-CASE-0003-R09
+Th,90,锕系,02-CASE-0003-R10
