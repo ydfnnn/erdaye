@@ -1,0 +1,4 @@
+record_id,category,period,raw_value,unit,symbol_unit,displayed_symbols,graphic_equivalent,glyph_id,scope,rounding_rule
+ISO-CASE-0002-R01,罗马,A.D.,,人,10000000,5,50000000,ISO-CASE-0002-G1,当行高亮,核对整符号，未标明原数据舍入规则
+ISO-CASE-0002-R02,中国,A.D.,,人,10000000,5,50000000,ISO-CASE-0002-G1,当行高亮,核对整符号，未标明原数据舍入规则
+ISO-CASE-0002-R03,阿拉伯帝国,800,,人,10000000,5,50000000,ISO-CASE-0002-G1,当行高亮,核对整符号，未标明原数据舍入规则

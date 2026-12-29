@@ -1,0 +1,2 @@
+record_id,category,period,raw_value,unit,symbol_unit,displayed_symbols,graphic_equivalent,glyph_id,scope,rounding_rule
+ISO-CASE-0008-R01,被迫流离失所人数,2015,24,人/分钟,1,24,24,ISO-CASE-0008-G1,右上图块,核对整符号，未标明原数据舍入规则

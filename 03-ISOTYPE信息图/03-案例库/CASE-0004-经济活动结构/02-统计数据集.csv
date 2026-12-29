@@ -1,0 +1,3 @@
+record_id,category,period,raw_value,unit,symbol_unit,displayed_symbols,graphic_equivalent,glyph_id,scope,rounding_rule
+ISO-CASE-0004-R01,信封框,,,人/千人,5,1,5,ISO-CASE-0004-G1,流通与服务,核对整符号，未标明原数据舍入规则
+ISO-CASE-0004-R02,十字框,,,人/千人,5,1,5,ISO-CASE-0004-G1,流通与服务,核对整符号，未标明原数据舍入规则

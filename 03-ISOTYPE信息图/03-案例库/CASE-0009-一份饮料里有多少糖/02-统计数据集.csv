@@ -1,0 +1,9 @@
+record_id,category,period,raw_value,unit,symbol_unit,displayed_symbols,graphic_equivalent,glyph_id,scope,rounding_rule
+ISO-CASE-0009-R01,水,,0,茶匙/份,1,0,0,ISO-CASE-0009-G1,20 fl oz,核对整符号，未标明原数据舍入规则
+ISO-CASE-0009-R02,维生素水,,8,茶匙/份,1,8,8,ISO-CASE-0009-G1,20 fl oz,核对整符号，未标明原数据舍入规则
+ISO-CASE-0009-R03,运动饮料,,9,茶匙/份,1,9,9,ISO-CASE-0009-G1,20 fl oz,核对整符号，未标明原数据舍入规则
+ISO-CASE-0009-R04,纯橙汁,,11,茶匙/份,1,11,11,ISO-CASE-0009-G1,16 fl oz,核对整符号，未标明原数据舍入规则
+ISO-CASE-0009-R05,能量饮料,,13,茶匙/份,1,13,13,ISO-CASE-0009-G1,16 fl oz,核对整符号，未标明原数据舍入规则
+ISO-CASE-0009-R06,加糖茶,,14,茶匙/份,1,14,14,ISO-CASE-0009-G1,20 fl oz,核对整符号，未标明原数据舍入规则
+ISO-CASE-0009-R07,汽水,,15,茶匙/份,1,15,15,ISO-CASE-0009-G1,20 fl oz,核对整符号，未标明原数据舍入规则
+ISO-CASE-0009-R08,果汁饮料,,17,茶匙/份,1,17,17,ISO-CASE-0009-G1,16 fl oz,核对整符号，未标明原数据舍入规则

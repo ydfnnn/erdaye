@@ -1,0 +1,4 @@
+record_id,category,period,raw_value,unit,symbol_unit,displayed_symbols,graphic_equivalent,glyph_id,scope,rounding_rule
+ISO-CASE-0010-R01,轻轨车,,1,辆,1,1,1,ISO-CASE-0010-G1,200 人,核对整符号，未标明原数据舍入规则
+ISO-CASE-0010-R02,巴士,,5,辆,1,5,5,ISO-CASE-0010-G2,200 人,核对整符号，未标明原数据舍入规则
+ISO-CASE-0010-R03,小汽车,,180,辆,1,180,180,ISO-CASE-0010-G3,200 人,核对整符号，未标明原数据舍入规则

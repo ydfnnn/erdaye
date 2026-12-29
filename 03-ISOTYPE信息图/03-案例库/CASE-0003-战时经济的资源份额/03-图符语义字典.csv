@@ -1,0 +1,4 @@
+glyph_id,concept_zh,concept_en,visual_category,key_silhouette_features,omitted_details,composition_formula,color_semantic
+ISO-CASE-0003-G1,石油,Petroleum,物资,圆柱桶与横箍,金属反光、透视,油桶重复加实心或空心,红黑代表两组，空心代表其余
+ISO-CASE-0003-G2,铁矿含铁量,Iron content,物资,斜肩金属块,矿石肌理,块形加 Fe,沿用所在列的组别
+ISO-CASE-0003-G3,铜矿含铜量,Copper content,物资,同轮廓金属块,矿石肌理,块形加 Cu,沿用所在列的组别

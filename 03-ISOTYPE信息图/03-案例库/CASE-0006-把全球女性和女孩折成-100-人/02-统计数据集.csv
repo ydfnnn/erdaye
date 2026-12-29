@@ -1,0 +1,3 @@
+record_id,category,period,raw_value,unit,symbol_unit,displayed_symbols,graphic_equivalent,glyph_id,scope,rounding_rule
+ISO-CASE-0006-R01,亚洲,,52,百分点,1,52,52,ISO-CASE-0006-G1,全球女性和女孩,核对整符号，未标明原数据舍入规则
+ISO-CASE-0006-R02,其他地区,,48,百分点,1,48,48,ISO-CASE-0006-G2,全球女性和女孩,核对整符号，未标明原数据舍入规则

@@ -84,7 +84,9 @@ ISOTYPE 的关键不只是“画风相同的扁平图标”，而是**借助标�
 3. Stanford Encyclopedia of Philosophy，*Otto Neurath: Visual Education*：https://plato.stanford.edu/entries/neurath/visual-education.html
 4. Christopher Burke，*Talking pictures (Isotype)*，Eye Magazine（2008）：https://www.eyemagazine.com/feature/article/talking-pictures1
 
-**本项目当前状态：** 已建立独立研究目录、专项案例库 `03-案例库/` 与拆解模板，等待通过多轮对话推敲后逐步收入经核实的原作与图符案例。
+**研究进度**　[专项索引](./03-案例库/00-案例研究索引.md) 现收录历史图版候选、当代方法级应用及视觉借鉴。历史图版的研究编号不代表馆藏鉴定已完成。
+
+比较 [ISO-CASE-0004](./03-案例库/CASE-0004-经济活动结构/03-图符词汇与造型语法拆解.md) 和 [ISO-CASE-0012](./03-案例库/CASE-0012-四部电影的图符海报/03-图符词汇与造型语法拆解.md) 时，先判断重复对象承担的任务。前者按人形计量并以行业标志分组，后者用人物与道具的相对位置提示剧情。只有前者可按图例还原数量。
 
 ## 2026-12-03｜当代象形单位转译
 

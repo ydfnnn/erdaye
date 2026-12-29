@@ -1,0 +1,4 @@
+glyph_id,concept_zh,concept_en,visual_category,key_silhouette_features,omitted_details,composition_formula,color_semantic
+ISO-CASE-0014-G1,售票,Ticket sales,服务,斜置票券与缺口,金额、票号,房框加柜台和票券,深色票面反白描边
+ISO-CASE-0014-G2,咨询,Information,服务,耳麦、屏幕,键盘、表情,房框加佩戴耳麦的人,白形衬深灰
+ISO-CASE-0014-G3,纪念品,Gifts,服务,方盒、蝴蝶结,包装花纹,房框加柜台和礼物,深色礼盒嵌在白底

@@ -1,0 +1,4 @@
+glyph_id,concept_zh,concept_en,visual_category,key_silhouette_features,omitted_details,composition_formula,color_semantic
+ISO-CASE-0005-G1,汽车,Motor car,设备,挡风玻璃与双灯,车身纵深、道路,正面车头水平重复,红色标车
+ISO-CASE-0005-G2,电话,Telephone,设备,弧形听筒与底座,线缆、数字盘,听筒加座机,黑色标电话
+ISO-CASE-0005-G3,收音机,Radio set,设备,矩形面板与双钮,木纹、天线,方框内嵌扬声孔,蓝色标收音机

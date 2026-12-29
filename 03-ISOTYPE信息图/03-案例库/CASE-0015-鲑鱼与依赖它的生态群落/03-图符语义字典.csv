@@ -1,0 +1,4 @@
+glyph_id,concept_zh,concept_en,visual_category,key_silhouette_features,omitted_details,composition_formula,color_semantic
+ISO-CASE-0015-G1,卵与鱼苗,Eggs and fry,生命阶段,小圆点簇,卵膜、内部结构,点簇配阶段名,红色定位鲑鱼
+ISO-CASE-0015-G2,鲑鱼残骸,Carcass,生命阶段,鱼头、细脊骨与尾,组织细节,头尾之间以细线相接,红色延续同一物种
+ISO-CASE-0015-G3,熊,Bear,关联物种,拱背、短耳、粗足,毛发、面部细节,侧影放在关联弧带中,深色区分关联物种

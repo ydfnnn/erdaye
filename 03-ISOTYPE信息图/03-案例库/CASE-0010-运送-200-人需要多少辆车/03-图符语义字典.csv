@@ -1,0 +1,4 @@
+glyph_id,concept_zh,concept_en,visual_category,key_silhouette_features,omitted_details,composition_formula,color_semantic
+ISO-CASE-0010-G1,轻轨车,Light rail vehicle,车辆,长窗带、铰接处和车顶集电装置,站台、车内乘客,整车侧面加行注,灰绿
+ISO-CASE-0010-G2,巴士,Bus,车辆,长方车身、车窗带、双轮,司机、道路,整车横排,浅色车身与紫色轮部
+ISO-CASE-0010-G3,小汽车,Automobile,车辆,短车身、车顶与双轮,乘客、车牌,车形等距排列成矩阵,多色没有数量含义

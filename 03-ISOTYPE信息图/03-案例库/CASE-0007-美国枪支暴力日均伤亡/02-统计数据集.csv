@@ -1,0 +1,3 @@
+record_id,category,period,raw_value,unit,symbol_unit,displayed_symbols,graphic_equivalent,glyph_id,scope,rounding_rule
+ISO-CASE-0007-R01,死亡,2015–2016,36,人/日,1,36,36,ISO-CASE-0007-G1,图示日均,核对整符号，未标明原数据舍入规则
+ISO-CASE-0007-R02,受伤,2015–2016,76,人/日,1,76,76,ISO-CASE-0007-G2,图示日均,核对整符号，未标明原数据舍入规则

@@ -1,0 +1,4 @@
+record_id,category,period,raw_value,unit,symbol_unit,displayed_symbols,graphic_equivalent,glyph_id,scope,rounding_rule
+ISO-CASE-0003-R01,红色组,,,百分点,10,7,70,ISO-CASE-0003-G1,上图石油,核对整符号，未标明原数据舍入规则
+ISO-CASE-0003-R02,其他国家,,,百分点,10,2,20,ISO-CASE-0003-G1,上图石油,核对整符号，未标明原数据舍入规则
+ISO-CASE-0003-R03,黑色组,,,百分点,10,1,10,ISO-CASE-0003-G1,上图石油,核对整符号，未标明原数据舍入规则
